@@ -1,0 +1,15 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.github$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^README\.Rmd$
+^ROADMAP\.md$
+^SPEC\.md$
+^\.gitignore$
+^cran-comments\.md$
+^doc$
+^Meta$
+^research-stage$
+^data-raw$
